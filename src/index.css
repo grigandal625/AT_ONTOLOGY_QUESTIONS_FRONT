@@ -1,0 +1,186 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  background: #f5f5f5;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.tree-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tree-title-label {
+  color: rgba(0, 0, 0, 0.88);
+  font-weight: 500;
+  opacity: 1;
+}
+
+.inline-editable-text {
+  display: inline-block;
+  min-width: 40px;
+  white-space: pre-wrap;
+}
+
+.inline-editable-text.editable {
+  cursor: text;
+  border-bottom: 1px dashed #d9d9d9;
+}
+
+.summary-answer-row,
+.summary-correctness-row,
+.summary-action-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 4px 0;
+  border-bottom: 1px dashed #f0f0f0;
+}
+
+.summary-questions-table .ant-table-cell {
+  vertical-align: top;
+}
+
+.summary-print-mode .ant-table-thead > tr > th,
+.summary-print-mode .ant-table-tbody > tr > td {
+  border: 2px solid #000 !important;
+}
+
+.summary-print-mode .ant-table table {
+  border-collapse: collapse !important;
+}
+
+.summary-print-mode .summary-answer-row,
+.summary-print-mode .summary-correctness-row {
+  border-bottom: 2px solid #000 !important;
+  padding: 0 4px !important;
+}
+
+.summary-print-mode .summary-answers-cell .ant-space-item:last-child .summary-answer-row,
+.summary-print-mode .summary-correctness-cell .ant-space-item:last-child .summary-correctness-row {
+  border-bottom: none !important;
+}
+
+.summary-print-mode .summary-element-questions-cell {
+  padding: 0 !important;
+}
+
+.summary-print-mode .summary-question-list-row {
+  border-bottom: 2px solid #000 !important;
+  padding: 0 4px;
+}
+
+.summary-print-mode .summary-question-list-row:last-child {
+  border-bottom: none !important;
+}
+
+.summary-print-mode .summary-questions-table .ant-table-tbody > tr > td.summary-answers-cell,
+.summary-print-mode .summary-questions-table .ant-table-tbody > tr > td.summary-correctness-cell {
+  padding: 0 !important;
+}
+
+.summary-print-mode .summary-answers-cell .ant-space-vertical,
+.summary-print-mode .summary-correctness-cell .ant-space-vertical {
+  row-gap: 0 !important;
+}
+
+.summary-question-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.summary-question-list-row {
+  padding: 4px 0;
+  border-bottom: 1px dashed #f0f0f0;
+}
+
+.summary-question-list-row:last-child {
+  border-bottom: none;
+}
+
+.summary-readonly-checkbox {
+  pointer-events: none;
+}
+
+.summary-print-check-icon svg {
+  stroke: currentColor;
+  stroke-width: 2.5px;
+  stroke-linejoin: round;
+}
+
+.summary-print-cross-icon svg {
+  width: 11px;
+  height: 11px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .page-container {
+    max-width: none;
+    padding: 0;
+  }
+
+  .ant-tabs-nav {
+    display: none !important;
+  }
+
+  .ant-card {
+    box-shadow: none;
+    border: none;
+  }
+
+  .summary-page .ant-table-thead > tr > th,
+  .summary-page .ant-table-tbody > tr > td {
+    border: 2px solid #000 !important;
+  }
+
+  .summary-page .ant-table table {
+    border-collapse: collapse !important;
+  }
+
+  .summary-page .summary-answer-row,
+  .summary-page .summary-correctness-row {
+    border-bottom: 2px solid #000 !important;
+    padding: 0 4px !important;
+  }
+
+  .summary-page .summary-answers-cell .ant-space-item:last-child .summary-answer-row,
+  .summary-page .summary-correctness-cell .ant-space-item:last-child .summary-correctness-row {
+    border-bottom: none !important;
+  }
+
+  .summary-page .summary-element-questions-cell {
+    padding: 0 !important;
+  }
+
+  .summary-page .summary-question-list-row {
+    border-bottom: 2px solid #000 !important;
+    padding: 0 4px;
+  }
+
+  .summary-page .summary-question-list-row:last-child {
+    border-bottom: none !important;
+  }
+
+  .summary-page .summary-questions-table .ant-table-tbody > tr > td.summary-answers-cell,
+  .summary-page .summary-questions-table .ant-table-tbody > tr > td.summary-correctness-cell {
+    padding: 0 !important;
+  }
+
+  .summary-page .summary-answers-cell .ant-space-vertical,
+  .summary-page .summary-correctness-cell .ant-space-vertical {
+    row-gap: 0 !important;
+  }
+}
+
