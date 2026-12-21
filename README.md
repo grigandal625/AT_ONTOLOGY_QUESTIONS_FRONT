@@ -21,7 +21,7 @@ Vite + React + TypeScript + Ant Design + Redux Toolkit + React Router.
 | `API_HOST` | Хост API |
 | `API_PORT` | Порт API |
 
-В dev-режиме хост/порт/протокол API можно задать через `.env`/`.env.development` (`VITE_API_PROTOCOL`, `VITE_API_HOST`, `VITE_API_PORT`).
+В dev-режиме хост/порт/протокол API можно задать через `.env`/`.env.development` (`VITE_API_PROTOCOL`, `VITE_API_HOST`, `VITE_API_PORT`); в production-сборке используются только runtime-значения из `window.env` (`public/env-config.js`), подставляемые `entrypoint.sh` из переменных контейнера — пересборка при смене `API_HOST`/`API_PORT`/`API_PROTOCOL` не требуется. Запрещающие iframe-заголовки не выставляются, интерфейс можно встраивать в iframe (например, `AT_RENDERER`).
 
 ## Разработка и проверка
 
